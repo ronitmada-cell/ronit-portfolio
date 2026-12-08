@@ -34,7 +34,7 @@ function Hero() {
             </a>
             {resumeAvailable ? (
               <a className="button-secondary" href="/Ronit_Mada_CV.pdf" download="Ronit_Mada_CV.pdf">
-                Download resume <Download size={15} aria-hidden="true" />
+                Download Resume <Download size={15} aria-hidden="true" />
               </a>
             ) : (
               <button className="button-secondary resume-unavailable" type="button" disabled>

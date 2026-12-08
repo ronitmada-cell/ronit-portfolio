@@ -30,6 +30,7 @@ const projects = [
     tags: ['Python', 'FastAPI', 'Machine Learning'],
     icon: Layers3,
     bars: [49, 70, 56, 80, 63, 87, 72],
+    repositoryUrl: 'https://github.com/ronitmada-cell/Play_Tennis_API',
   },
 ]
 
@@ -72,9 +73,17 @@ function Projects() {
                 <div className="project-body">
                   <div className="project-topline">
                     <h3 className="project-title">{project.title}</h3>
-                    <button className="github-placeholder" type="button" disabled title="Project repository link not provided">
-                      <SocialIcon network="github" size={14} /> Link coming soon
-                    </button>
+                    {project.repositoryUrl && (
+                      <a
+                        className="project-github-link"
+                        href={project.repositoryUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`View ${project.title} on GitHub`}
+                      >
+                        <SocialIcon network="github" size={14} /> View on GitHub
+                      </a>
+                    )}
                   </div>
                   <p className="project-description">{project.description}</p>
                   <div className="project-tags">
